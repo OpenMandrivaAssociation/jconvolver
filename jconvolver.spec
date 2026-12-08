@@ -4,10 +4,10 @@ Summary:	Audio convolution engine for JACK
 Name:	 jconvolver
 Version:	1.1.0
 Release:	2
-License:	GPLv2+
+License:	GPL-2.0-or-later
 Group:	Sound
 Url:	https://kokkinizita.linuxaudio.org/linuxaudio/
-Source0:	http://www.kokkinizita.net/linuxaudio/downloads/%{name}-%{version}.tar.bz2
+Source0:	https://kokkinizita.linuxaudio.org/linuxaudio/downloads/%{name}-%{version}.tar.bz2
 Source100:	jconvolver.rpmlintrc
 Patch0:	jconvolver-1.1.0-fix-makefile.patch
 Patch1:	jconvolver-1.1.0-workaround-for-pipewire.patch
